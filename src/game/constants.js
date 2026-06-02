@@ -1,0 +1,54 @@
+export const GAME_WIDTH = 960;
+export const GAME_HEIGHT = 540;
+
+export const SCORE_CHIP_POINTS = 10;
+export const SCORE_BREAK_POINTS = 100;
+export const BREAKER_COMBO_WINDOW = 3000;
+export const BREAKER_COMBO_REQUIRED_BREAKS = 4;
+export const BREAKER_SCORE_MULTIPLIER = 2;
+
+export const PLAYER_SIZE = 36;
+export const PLAYER_SPEED = 220;
+export const PLAYER_START_X = 120;
+export const PLAYER_START_Y = GAME_HEIGHT / 2;
+export const PLAYER_BLAST_FORCE_MULTIPLIER = 2.2;
+export const PLAYER_BLAST_MAX_SPEED = 720;
+export const PLAYER_BLAST_DECAY = 0.0022;
+
+export const SCENE_BACKGROUND_COLOR = 0x0f172a;
+export const SCENE_BACKGROUND_STYLE = '#0f172a';
+export const WALL_COLOR = 0x334155;
+export const WALL_CRACK_COLOR = 0x1e293b;
+
+export const WALL_CHUNK_SIZE = 24;
+export const WALL_MAX_HEALTH = 6;
+export const BULLET_CHIP_HITS = WALL_MAX_HEALTH;
+export const BULLET_CHIP_STEP = WALL_CHUNK_SIZE / BULLET_CHIP_HITS;
+export const MIN_WALL_CHUNK_SIZE = 4;
+
+export const STREAM_SEGMENT_WIDTH = WALL_CHUNK_SIZE * 12;
+export const STREAM_SEGMENT_COLUMNS = STREAM_SEGMENT_WIDTH / WALL_CHUNK_SIZE;
+export const STREAM_BOUNDARY_HEIGHT = WALL_CHUNK_SIZE;
+export const STREAM_SAFE_START_SEGMENTS = 2;
+export const STREAM_SPAWN_AHEAD_DISTANCE = GAME_WIDTH * 2;
+export const STREAM_CLEANUP_DISTANCE = GAME_WIDTH * 1.5;
+export const WORLD_RIGHT_PADDING = GAME_WIDTH;
+
+export const CAMERA_FOLLOW_TRIGGER_RATIO = 0.5;
+export const CAMERA_FOLLOW_LERP = 0.12;
+export const CAMERA_FOLLOW_EPSILON = 0.35;
+
+export const BULLET_SPEED = 560;
+export const BULLET_COOLDOWN = 140;
+export const BULLET_CHIP_FORCE = 180;
+export const BULLET_CHIP_PULSE_RADIUS = 16;
+
+export const GRENADE_SPEED = 320;
+export const GRENADE_COOLDOWN = 700;
+export const GRENADE_FUSE = 900;
+export const GRENADE_BLAST_RADIUS = 94;
+export const GRENADE_MAX_CHUNKS = 18;
+export const EXPLOSION_IMPACT_FALLOFF = 1.6;
+
+export const DEBRIS_LIFETIME = 2800;
+export const DEBRIS_MIN_SIZE = 4;
